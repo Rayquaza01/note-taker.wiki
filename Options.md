@@ -52,7 +52,7 @@ Default: `Disable`
 
 # Subdomains Mode
 Whether to ignore (whitelist) or enforce (blacklist) subdomains. Does nothing if [Site Mode](#site-mode) is set to URL.  
-Setting this to whitelist will make Site Notes ignore subdomains unless the domain is listed in the [Ignore/Enforce Subdomains](#ignore-enforce-subdomains) option.  
+Setting this to whitelist will make Site Notes ignore subdomains unless the domain is listed in the [Ignore/Enforce Subdomains](#ignoreenforce-subdomains) option.  
 The opposite is true for blacklist.  
 Example: 
  * When set to whitelist, `addons.mozilla.org` and `developer.mozilla.org` will return the same notes (`mozilla.org`).  
