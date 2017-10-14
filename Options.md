@@ -71,7 +71,7 @@ Whether or not to show a badge on the toolbar icon. There are 4 modes.
  3. `Bullets` will count the number of lines starting with a bullet (see [Bullet Types](#bullet-types)) and display that number in the badge. If a note doesn't contain a bullet, there will be no badge.
  4. `Enabled + Bullets` will make a `!` appear on the icon on the icon for sites that have a note unless there are bullets in the note. If there are bullets, the number of lines starting with a bullet will be displayed on the badge.
 
-This option respects [Site Notes in Private Browsing](#site-notes-in-private-browsing)  
+This option respects [Site Notes in Private Browsing](#site-notes-in-private-browsing) and [Site Mode](#site-mode)  
 Default: `Disabled`
 
 # Notification Badge Color
