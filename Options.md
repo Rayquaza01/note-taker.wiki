@@ -56,10 +56,28 @@ Setting this to whitelist will make Site Notes ignore subdomains unless the doma
 The opposite is true for blacklist.  
 Example: 
  * When set to whitelist, `addons.mozilla.org` and `developer.mozilla.org` will return the same notes (`mozilla.org`).  
- * When set to blacklist, `addons.mozilla.org` and `developer.mozilla.org` will return different notes.
+ * When set to blacklist, `addons.mozilla.org` and `developer.mozilla.org` will return different notes.  
 Default: `Blacklist`
 
 # Ignore/Enforce Subdomains
 A list of domains (separated by spaces) to whitelist or blacklist subdomains on. Blacklisting or Whitelisting depends on the [Subdomains Mode](#subdomains-mode) option.  
 Example:  
  * When set to whitelist and `mozilla.org` is in the list, `addons.mozilla.org` and `developer.mozilla.org` will return different notes.
+
+# Notification Badge
+Whether or not to show a badge on the toolbar icon. There are 4 modes.
+ 1. `Disabled` will make the badge never appear. 
+ 2. `Enabled` will make a `!` appear on the icon on the icon for sites that have a note.
+ 3. `Bullets` will count the number of lines starting with a bullet (see [Bullet Types](#bullet-types)) and display that number in the badge. If a note doesn't contain a bullet, there will be no badge.
+ 4. `Enabled + Bullets` will make a `!` appear on the icon on the icon for sites that have a note unless there are bullets in the note. If there are bullets, the number of lines starting with a bullet will be displayed on the badge.
+
+This option respects [Site Notes in Private Browsing](#site-notes-in-private-browsing)  
+Default: `Disabled`
+
+# Notification Badge Color
+The color of the badge on the toolbar icon. No affect if [Notification Badge](#notification-badge) is set to `Disabled`.  
+Default: `D90000`
+
+# Bullet Types
+A space separated list of bullets to detect in notes. No affect if [Notification Badge](#notification-badge) is not set to `Bullets` or `Enabled + Bullets`.  
+Default: `* + -`
