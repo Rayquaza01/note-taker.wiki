@@ -79,5 +79,5 @@ The color of the badge on the toolbar icon. No affect if [Notification Badge](#n
 Default: `D90000`
 
 # Bullet Types
-A space separated list of bullets to detect in notes. No affect if [Notification Badge](#notification-badge) is not set to `Bullets` or `Enabled + Bullets`.  
+A space separated list of bullets to detect in notes. No affect unless [Notification Badge](#notification-badge) is set to `Bullets` or `Enabled + Bullets`.  
 Default: `* + -`
