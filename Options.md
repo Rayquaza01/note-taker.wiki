@@ -81,3 +81,24 @@ Default: `D90000`
 # Bullet Types
 A space separated list of bullets to detect in notes. No effect unless [Notification Badge](#notification-badge) is set to `Bullets` or `Enabled + Bullets`.  
 Default: `* + -`
+
+# URL Parameters In Site Notes
+URL parameters to include in per-URL notes. Separated by spaces.  
+Default: `q v`
+
+# Number of Tabs
+Number of tabs to display for notes.  
+Default: `1` (Disabled)
+
+# Padding
+Padding for text box in pixels.  
+Default: `5`
+
+# Text Direction
+Direction of text in text area.  
+Default: `Left To Right`
+
+# Shortcuts
+Keyboard shortcuts for the sidebar and popup. [Possible values for shortcuts](https://developer.mozilla.org/docs/Mozilla/Add-ons/WebExtensions/manifest.json/commands#Shortcut_values).  
+Popup Shortcut Default: `Ctrl+Alt+N`  
+Sidebar Shortcut Default: `Alt+Shift+N`
