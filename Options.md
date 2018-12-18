@@ -84,6 +84,16 @@ Default: `* + -`
 
 # URL Parameters In Site Notes
 URL parameters to include in per-URL notes. Separated by spaces.  
+
+In a URL, everything after the ? is a parameter. They are formatted like this: `?param1=value1&param2=value2&...`  
+This option takes parameters (ex `param1`, `param2`) to whitelist in URL notes.
+
+A YouTube video URL looks like this: `https://www.youtube.com/watch?v=dQw4w9WgXcQ`.  
+The parameter, `v`, designates which video you are on, and without it every YouTube video would be assigned to the note `www.youtube.com/watch`. Having `v` in the parameters allows each video to have its own note.  
+A different parameter, for example, the `t` in `https://www.youtube.com/watch?v=dQw4w9WgXcQ&t=108s`, will not appear in the notes unless it is also whitelisted in this option.
+
+`q` is the parameter for search terms on most search engines (Google, Bing, DuckDuckGo, etc.), so it allows different searches to have their own notes.
+
 Default: `q v`
 
 # Number of Tabs
